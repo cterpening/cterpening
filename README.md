@@ -13,6 +13,8 @@ Short, independent briefings in soft launch, with AI narration and source links.
 - **[Previously in AWS](https://cterpening.github.io/previously-in-aws/)**: AWS launches, service changes, and retirements.
 - **[Previously in Google Cloud](https://cterpening.github.io/previously-in-google-cloud/)**: Google Cloud releases and service changes.
 - **[Previously in AI](https://cterpening.github.io/previously-in-ai/)**: AI model launches and retirements.
+- **[Previously in Oracle Cloud](https://cterpening.github.io/previously-in-oracle-cloud/)**: Oracle Cloud releases and service changes.
+- **[Previously in IaC](https://cterpening.github.io/previously-in-iac/)**: Terraform, OpenTofu, Bicep and provider changes.
 
 ### Just for fun
 
