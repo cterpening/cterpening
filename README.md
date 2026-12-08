@@ -2,6 +2,10 @@
 
 I’m an Azure platform architect focused on Terraform, OpenTofu, and cloud automation. Here are a few projects I build and maintain outside of work.
 
+### Selected engineering projects
+
+- **[Cloud Sandbox Workshop](https://github.com/cterpening/Cloud_Sandbox)**: Hands-on cloud labs with local exercises, Terraform for Azure, and verification steps.
+- **[Azure Architecture IaC Starters](https://cterpening.github.io/azure-architecture-starter-site/)**: A searchable catalog of Microsoft reference architectures and a roadmap for my Terraform and Bicep starters.
 - **[Browse the Certification Study Library](https://cterpening.github.io/certification-study-library/)**: Independent, AI-assisted study guides grounded in official exam objectives and public sources.
 - **[See the sports schedule](https://cterpening.github.io/What_Channel_Is_The_Game/)**: A side project that pulls game times, TV channels, and radio listings into one schedule.
 
