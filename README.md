@@ -19,6 +19,7 @@ Short, independent briefings in soft launch, with AI narration and source links.
 - **[Previously in AI](https://cterpening.github.io/previously-in-ai/)**: AI model launches and retirements.
 - **[Previously in Oracle Cloud](https://cterpening.github.io/previously-in-oracle-cloud/)**: Oracle Cloud releases and service changes.
 - **[Previously in IaC](https://cterpening.github.io/previously-in-iac/)**: Terraform, OpenTofu, Bicep and provider changes.
+- **[Previously in Data Platforms](https://previously-in-data-platforms.mythicpenny7.chatgpt.site)**: Databricks, Microsoft Fabric, and Snowflake updates.
 
 ### Just for fun
 
