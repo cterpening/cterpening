@@ -13,6 +13,10 @@ This checklist applies to new episodes across the Previously in series. It does 
 
 Keep official product names and version numerals in every transcript, title, and show note (for example, **PostgreSQL 19**). Expand them for pronunciation only in the speech input. Check the public transcript for speech-only spellings before publishing.
 
+## One More Byte
+
+For suitable new episodes, close with a short verified technology-history fact or an episode-relevant fact, then a brief playful line if it fits. Only say “on this day” when the anniversary matches the episode's clearly stated coverage date. Cite the fact in the show notes and include the same words in audio and transcript. Skip the segment after serious incidents or when there is no good fit. Do not alter already published episodes just to add the segment.
+
 ## What to check by show
 
 | Show | Government coverage |
