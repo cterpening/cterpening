@@ -9,6 +9,10 @@ This checklist applies to new episodes across the Previously in series. It does 
 3. Commercial availability, government availability, compliance authorization, and a customer's eligibility are distinct. Verify each claim independently. Keep private tenants, client details, and project-specific impact-level discussion off air. When there is no verified material item, skip the segment. Use the same approved script for the audio and transcript, and link to the exact announcement in the episode notes.
 4. Decide which show owns the story. A cloud show owns region and service rollout news; AI owns model lifecycle and availability; IaC owns tooling changes; Data Platforms owns data-engineering and governance changes. Cross-reference another episode when useful instead of repeating the full item.
 
+## Transcript and narration
+
+Keep official product names and version numerals in every transcript, title, and show note (for example, **PostgreSQL 19**). Expand them for pronunciation only in the speech input. Check the public transcript for speech-only spellings before publishing.
+
 ## What to check by show
 
 | Show | Government coverage |
