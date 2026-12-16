@@ -7,7 +7,6 @@ I’m an Azure platform architect focused on Terraform, OpenTofu, and cloud auto
 - **[Azure Architecture IaC Starters](https://cterpening.github.io/azure-architecture-starter-site/)**: A searchable catalog of Microsoft reference architectures and a roadmap for my Terraform and Bicep starters.
 - **[Certification Study Library](https://cterpening.github.io/certification-study-library/)**: Independent, AI-assisted study guides grounded in official exam objectives and public sources.
 - **[Architecture Icon Archive](https://github.com/cterpening/ArchitectureIconArchive)**: Version-pinned cloud, DevOps, and AI icons you can reuse in architecture diagrams.
-- **[Sports Schedule](https://cterpening.github.io/What_Channel_Is_The_Game/)**: A side project that pulls game times, TV channels, and radio listings into one schedule.
 
 ### Work in Progress
 
@@ -20,5 +19,6 @@ I’m an Azure platform architect focused on Terraform, OpenTofu, and cloud auto
 
 ### Just for fun
 
+- **[Sports Schedule](https://cterpening.github.io/What_Channel_Is_The_Game/)**: A side project that pulls game times, TV channels, and radio listings into one schedule.
 - **[Play KidAdventure](https://cterpening.github.io/KidAdventure/)**: A retro treasure hunt inspired by Atari’s Adventure.
 - **[Play ChicagoAdventure](https://cterpening.github.io/ChicagoAdventure/)**: A browser adventure with a rotating lineup of Chicago stops.
