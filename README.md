@@ -9,6 +9,11 @@ I’m an Azure platform architect focused on Terraform, OpenTofu, and cloud auto
 - **[Architecture Icon Archive](https://github.com/cterpening/ArchitectureIconArchive)**: Version-pinned cloud, DevOps, and AI icons you can reuse in architecture diagrams.
 - **[Sports Schedule](https://cterpening.github.io/What_Channel_Is_The_Game/)**: A side project that pulls game times, TV channels, and radio listings into one schedule.
 
+### Work in Progress
+
+- **[Azure GxP Policy Initiatives](https://github.com/cterpening/azure-gxp-policy-initiatives)**: Audit-only Azure Policy and evidence collection for FDA 21 CFR Part 11 and EU GMP Annex 11 reviews. Tested with synthetic data; live Azure validation is pending.
+- **[Azure Bulk Cost Estimator](https://cterpening.github.io/AzureBulkCostEstimator-Portfolio/)**: A browser-based prototype that turns Azure resource inventories into cost estimates and flags missing usage or pricing before showing a total.
+
 ### Podcasts
 
 - **[Previously In Podcasts](https://previouslyinpodcasts.com/)**: 13 short, independent tech briefings with AI narration and links to original sources. Browse the shows and find Apple Podcasts, Spotify, and RSS links in one place.
